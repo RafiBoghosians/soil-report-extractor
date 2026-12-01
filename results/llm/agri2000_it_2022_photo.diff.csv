@@ -1,0 +1,25 @@
+outcome,gold,pred,status
+found,sand 51.0 %,"51,0 %",proposed
+found,ph_water 8.24,"8,24",proposed
+found,carbonate_total 8.0 %,"8,0 %",proposed
+found,carbonate_active 4.0 %,"4,0 %",proposed
+found,c_n_ratio 5.4,"5,4",proposed
+found,mg_k_ratio 5.4 meq/meq,"5,4 meq/meq",proposed
+found,p_available 12 ppm,12 ppm,proposed
+found,k_exchangeable 440 ppm,440 ppm,proposed
+found,ca_exchangeable 4584 ppm,4584 ppm,proposed
+found,mg_exchangeable 729 ppm,729 ppm,proposed
+found,na_exchangeable 105 ppm,105 ppm,proposed
+found,fe_available 3.8 ppm,"3,8 ppm",proposed
+found,mn_available 2.6 ppm,"2,6 ppm",proposed
+missed,silt 34.0 %,,
+missed,clay 15.0 %,,
+missed,ec 0.32 dS/m,,
+missed,cec 11.0 meq/100g,,
+wrong_value,organic_matter 0.83 %,"0,90 %",proposed
+missed,n_total 0.9 ‰,,
+wrong_value,zn_available 4.0 ppm,10 ppm,proposed
+missed,cu_available 1.1 ppm,,
+missed,b_available 0.5 ppm,,
+extra,,"Rame ass. (Cu) = 0,5 ppm (p1)",needs_review
+extra,,Boro ass. (B) = 0 ppm (p1),needs_review

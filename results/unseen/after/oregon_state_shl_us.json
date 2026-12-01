@@ -1,0 +1,406 @@
+{
+  "document": {
+    "file": "oregon_state_shl_us.pdf",
+    "sha256": "b6f54e23fad8c21ed8b6a5ecd30c3124293809355c2adb2bdd22e4050c3f71e4",
+    "pages": 1,
+    "page_sources": [
+      "text"
+    ],
+    "decimal_separator": ".",
+    "hidden_text": [],
+    "instruction_like_rows": []
+  },
+  "report": {
+    "laboratory": "Oregon State University Central Analytical Laboratory",
+    "report_id": "3079",
+    "sample": null,
+    "sampled_on": null,
+    "reported_on": "2020-05-28",
+    "depth_from_cm": null,
+    "depth_to_cm": null
+  },
+  "measurements": [
+    {
+      "name": "pH",
+      "analyte_code": "ph_water",
+      "value": 6.67,
+      "printed_value": "6.67",
+      "operator": null,
+      "unit": "units",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": "Measured in 1:1 soil:water ratio on Hanna benchtop meter",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        303.5,
+        235.8,
+        319.0,
+        244.6
+      ],
+      "printed_text": "Field 1 Right 1 3.1 0.22 6.67 6.82 22 BQL 3.0",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unknown_unit:units",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "PO4-P",
+      "analyte_code": "p_available",
+      "value": 22.0,
+      "printed_value": "22",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 22.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Measured using Bray P1",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        405.3,
+        235.8,
+        414.2,
+        244.6
+      ],
+      "printed_text": "Field 1 Right 1 3.1 0.22 6.67 6.82 22 BQL 3.0",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "NO3-N",
+      "analyte_code": "n_mineral",
+      "value": 3.0,
+      "printed_value": "3.0",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 3.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "2M KCl extraction measured using Griess reagents on VWR V1200 spectrophotometer",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        517.3,
+        235.7,
+        528.4,
+        244.5
+      ],
+      "printed_text": "Field 1 Right 1 3.1 0.22 6.67 6.82 22 BQL 3.0",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "code_family_disagreement:n_total",
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "NH4-N",
+      "analyte_code": "n_total",
+      "value": 2.5,
+      "printed_value": "2.5",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 2.5,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "2M KCl extraction measured on Lachat QuikChem 8500 Series 2 flow injection analyzer",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        517.3,
+        247.0,
+        528.4,
+        255.8
+      ],
+      "printed_text": "Field 2 2 2.0 0.14 6.58 6.78 13 BQL 2.5",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "value_out_of_plausible_range",
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Ca",
+      "analyte_code": "ca_exchangeable",
+      "value": 2841.0,
+      "printed_value": "2841",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 2841.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "1M ammonium acetate extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        207.3,
+        294.9,
+        225.1,
+        303.6
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "code_family_disagreement:ca_available",
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Mg",
+      "analyte_code": "mg_exchangeable",
+      "value": 809.0,
+      "printed_value": "809",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 809.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "1M ammonium acetate extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        257.0,
+        294.8,
+        270.4,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "code_family_disagreement:mg_available",
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "K",
+      "analyte_code": "k_exchangeable",
+      "value": 268.0,
+      "printed_value": "268",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 268.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "1M ammonium acetate extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        304.6,
+        294.8,
+        317.9,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "code_family_disagreement:k_available",
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "B",
+      "analyte_code": "b_available",
+      "value": 0.3,
+      "printed_value": "0.3",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 0.3,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "DTPA-sorbitol extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        353.3,
+        294.8,
+        364.4,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Cu",
+      "analyte_code": "cu_available",
+      "value": 2.5,
+      "printed_value": "2.5",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 2.5,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "DTPA-sorbitol extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        404.3,
+        294.8,
+        415.4,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Fe",
+      "analyte_code": "fe_available",
+      "value": 35.8,
+      "printed_value": "35.8",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 35.8,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "DTPA-sorbitol extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        457.9,
+        294.8,
+        473.5,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Mn",
+      "analyte_code": "mn_available",
+      "value": 27.0,
+      "printed_value": "27.0",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 27.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "DTPA-sorbitol extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        515.0,
+        294.8,
+        530.6,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Zn",
+      "analyte_code": "zn_available",
+      "value": 1.9,
+      "printed_value": "1.9",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 1.9,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "DTPA-sorbitol extraction measured on Agilent 5110 ICP-OES",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        569.6,
+        294.8,
+        580.7,
+        303.5
+      ],
+      "printed_text": "Field 1 Right 1 2841 809 268 0.3 2.5 35.8 27.0 1.9",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    }
+  ],
+  "recommendations": [],
+  "run": {
+    "method": "hybrid",
+    "model": "qwen2.5vl:7b",
+    "seconds": 252.9,
+    "llm_calls": 1,
+    "prompt_tokens": 2057,
+    "output_tokens": 1547
+  }
+}

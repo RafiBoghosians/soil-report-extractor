@@ -1,0 +1,525 @@
+{
+  "document": {
+    "file": "agri2000_it_2022_photo.jpg",
+    "sha256": "29c63e4cebc712a5c0ef617eadccbe38ad6ac4c991874836e55143177dd39394",
+    "pages": 1,
+    "page_sources": [
+      "ocr"
+    ],
+    "decimal_separator": ",",
+    "hidden_text": [],
+    "instruction_like_rows": []
+  },
+  "report": {
+    "laboratory": "[masked: may contain personal data]",
+    "report_id": "[masked: may contain personal data]",
+    "sample": null,
+    "sampled_on": "2022-02-10",
+    "reported_on": "2022-02-15",
+    "depth_from_cm": null,
+    "depth_to_cm": null
+  },
+  "measurements": [
+    {
+      "name": "Tessitura",
+      "analyte_code": "sand",
+      "value": 51.0,
+      "printed_value": "51,0",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 51.0,
+      "normalized_unit": "%",
+      "indicative": false,
+      "method": "Bouyoucous",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        556.6,
+        795.6,
+        615.9,
+        822.8
+      ],
+      "printed_text": "Sabbia % 51,0 Calcare attivo %: 4,0",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_not_on_row"
+      ]
+    },
+    {
+      "name": "Calcare Totale",
+      "analyte_code": "carbonate_total",
+      "value": 8.0,
+      "printed_value": "8,0",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 80000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Gasvolumetrico (De Astis)",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        1292.3,
+        755.9,
+        1335.5,
+        783.8
+      ],
+      "printed_text": "Tessitura : Calcare Totale %: 8,0",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_not_on_row"
+      ]
+    },
+    {
+      "name": "Calcare attivo",
+      "analyte_code": "carbonate_active",
+      "value": 4.0,
+      "printed_value": "4,0",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 40000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Druineau",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        1291.6,
+        790.0,
+        1334.8,
+        817.9
+      ],
+      "printed_text": "Sabbia % 51,0 Calcare attivo %: 4,0",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_not_on_row"
+      ]
+    },
+    {
+      "name": "pH (Acqua)",
+      "analyte_code": "ph_water",
+      "value": 8.24,
+      "printed_value": "8,24",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 8.24,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "1:2 * CO2",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        557.3,
+        898.0,
+        617.9,
+        925.9
+      ],
+      "printed_text": "pH (Acqua) : 8,24 Mg/K (meq/meq) : 5,4",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_not_on_row",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Sostanza organica Totale",
+      "analyte_code": "organic_matter",
+      "value": 0.9,
+      "printed_value": "0,90",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 9000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Met.Walkey Black",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        562.9,
+        1111.9,
+        615.9,
+        1146.0
+      ],
+      "printed_text": "zoto Totale °° 0,90 rt. x",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Fosforo assimilabile",
+      "analyte_code": "p_available",
+      "value": 12.0,
+      "printed_value": "12",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 12.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Olsen",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        576.1,
+        1149.5,
+        604.7,
+        1171.8
+      ],
+      "printed_text": "Fosforo assim. P ppm 12 =’",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Potassio sc. (K)",
+      "analyte_code": "k_exchangeable",
+      "value": 440.0,
+      "printed_value": "440",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 440.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Ext CI.Bario",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        562.9,
+        1177.4,
+        615.9,
+        1214.3
+      ],
+      "printed_text": "Potassio sc. K ppm 440",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "code_family_disagreement:k_available",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Calcio sc. (Ca)",
+      "analyte_code": "ca_exchangeable",
+      "value": 4584.0,
+      "printed_value": "4584",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 4584.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Ext CI.Bario",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        555.2,
+        1215.7,
+        620.7,
+        1248.4
+      ],
+      "printed_text": "Calcio sc. Ca ppm 4584 Oo nò0zmzî208qm!pr——=rr—rrr/ ——__0_ ao _0 yz",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "code_family_disagreement:ca_available",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Magnesio sc. (Mg)",
+      "analyte_code": "mg_exchangeable",
+      "value": 729.0,
+      "printed_value": "729",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 729.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Ext CI.Bario",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        565.0,
+        1249.8,
+        615.2,
+        1283.3
+      ],
+      "printed_text": "Magnesio sc. Mg ppm 729 E Aй",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "code_family_disagreement:mg_available",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Sodio sc. (Na)",
+      "analyte_code": "na_exchangeable",
+      "value": 105.0,
+      "printed_value": "105",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 105.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Ext CI.Bario",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        568.5,
+        1286.7,
+        613.8,
+        1309.7
+      ],
+      "printed_text": "Sodio sc. Na ppm 105 n",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "code_family_disagreement:na_available",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Ferro ass. (Fe)",
+      "analyte_code": "fe_available",
+      "value": 3.8,
+      "printed_value": "3,8",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 3.8,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Lindsay e Norwell",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        571.3,
+        1321.6,
+        609.6,
+        1347.4
+      ],
+      "printed_text": "Ferro ass. Fe ppm 3,8 |",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Manganese ass. (Mn)",
+      "analyte_code": "mn_available",
+      "value": 2.6,
+      "printed_value": "2,6",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 2.6,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Lindsay e Norwell",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        570.6,
+        1355.7,
+        609.6,
+        1381.5
+      ],
+      "printed_text": "Manganese ass.Mn ppm 2,6",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Zinco ass. (Zn)",
+      "analyte_code": "zn_available",
+      "value": 10.0,
+      "printed_value": "10",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 10.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Lindsay e Norwell",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        571.3,
+        1389.8,
+        610.3,
+        1447.0
+      ],
+      "printed_text": "Zinco E ass. Zn ppm 10",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Rame ass. (Cu)",
+      "analyte_code": "cu_available",
+      "value": null,
+      "printed_value": "0,5",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": "Lindsay e Norwell",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": null,
+      "printed_text": null,
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "value_not_grounded",
+        "model_reference_did_not_match_page",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Boro ass. (B)",
+      "analyte_code": "b_available",
+      "value": null,
+      "printed_value": "0",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": "Azometina H",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": null,
+      "printed_text": null,
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "value_not_grounded",
+        "model_reference_did_not_match_page",
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "C/N",
+      "analyte_code": "c_n_ratio",
+      "value": 5.4,
+      "printed_value": "5,4",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 5.4,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "Kjeldhal",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        1293.7,
+        859.0,
+        1336.2,
+        886.9
+      ],
+      "printed_text": "Argilla % 15,0 C/N : 5,4",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    },
+    {
+      "name": "Mg/K",
+      "analyte_code": "mg_k_ratio",
+      "value": 5.4,
+      "printed_value": "5,4",
+      "operator": null,
+      "unit": "meq/meq",
+      "expressed_as": null,
+      "normalized_value": 5.4,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "Ext CI.Bario",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        1293.7,
+        893.1,
+        1336.2,
+        921.0
+      ],
+      "printed_text": "pH (Acqua) : 8,24 Mg/K (meq/meq) : 5,4",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "target_range_reference_invented"
+      ]
+    }
+  ],
+  "recommendations": [],
+  "run": {
+    "method": "llm",
+    "model": "qwen2.5vl:7b",
+    "seconds": 204.6,
+    "llm_calls": 1,
+    "prompt_tokens": 2287,
+    "output_tokens": 1938
+  }
+}

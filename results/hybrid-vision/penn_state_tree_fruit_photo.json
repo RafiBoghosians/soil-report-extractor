@@ -1,0 +1,407 @@
+{
+  "document": {
+    "file": "penn_state_tree_fruit_photo.jpg",
+    "sha256": "e1c53555061dcc02b3e2d6d3fddac1b88a25e58c182e76de8f4a1b989d51d78d",
+    "pages": 1,
+    "page_sources": [
+      "ocr"
+    ],
+    "decimal_separator": ".",
+    "hidden_text": [],
+    "instruction_like_rows": []
+  },
+  "report": {
+    "laboratory": "Penn State Agricultural Analytical Services Laboratory",
+    "report_id": "210",
+    "sample": "Tree Fruit-1",
+    "sampled_on": null,
+    "reported_on": null,
+    "depth_from_cm": null,
+    "depth_to_cm": null
+  },
+  "measurements": [
+    {
+      "name": "Soil pH",
+      "analyte_code": "ph_water",
+      "value": 7.0,
+      "printed_value": "7.0",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 7.0,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        331.0,
+        620.6,
+        363.9,
+        641.4
+      ],
+      "printed_text": "Soil pH 7.0",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Phosphate (P,0;)",
+      "analyte_code": "p_available",
+      "value": 160.0,
+      "printed_value": "160",
+      "operator": null,
+      "unit": "lb/A",
+      "expressed_as": "P2O5",
+      "normalized_value": 179.336,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        334.6,
+        662.8,
+        371.1,
+        682.8
+      ],
+      "printed_text": "Phosphate (P,0;) 160 Ib/A",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "unit_not_on_row"
+      ]
+    },
+    {
+      "name": "Potash (K.O)",
+      "analyte_code": "k_exchangeable",
+      "value": 240.0,
+      "printed_value": "240",
+      "operator": null,
+      "unit": "lb/A",
+      "expressed_as": "K2O",
+      "normalized_value": 269.004,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        331.0,
+        703.6,
+        371.1,
+        724.3
+      ],
+      "printed_text": "Potash (K.O) 240 Ib/A",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "unit_not_on_row"
+      ]
+    },
+    {
+      "name": "Magnesium (MgO)",
+      "analyte_code": "mg_exchangeable",
+      "value": 332.0,
+      "printed_value": "332",
+      "operator": null,
+      "unit": "lb/A",
+      "expressed_as": "MgO",
+      "normalized_value": 372.1222,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        332.5,
+        745.7,
+        371.1,
+        766.5
+      ],
+      "printed_text": "Magnesium (MgO) 332 1b/A",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "unit_not_on_row"
+      ]
+    },
+    {
+      "name": "Calcium (CaO)",
+      "analyte_code": "ca_exchangeable",
+      "value": 4448.0,
+      "printed_value": "4448",
+      "operator": null,
+      "unit": "lb/A",
+      "expressed_as": "CaO",
+      "normalized_value": 4985.5408,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        328.2,
+        784.4,
+        385.4,
+        816.5
+      ],
+      "printed_text": "Calcium (CaO) 4448 Ib/A",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": [
+        "unit_not_on_row"
+      ]
+    },
+    {
+      "name": "pH",
+      "analyte_code": "ph_water",
+      "value": 5.0,
+      "printed_value": "5",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 50000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": 4.0,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        380.4,
+        1914.1,
+        387.5,
+        1925.5
+      ],
+      "printed_text": "pH | PШA |, 5 > , 4 M atter o % ppm mmhos/em mhos/ :",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_expected_for_analyte:%"
+      ]
+    },
+    {
+      "name": "Exchangeable Cations (meq/100g)",
+      "analyte_code": "cec",
+      "value": 9.1,
+      "printed_value": "9.1",
+      "operator": null,
+      "unit": "meq/100g",
+      "expressed_as": null,
+      "normalized_value": 9.1,
+      "normalized_unit": "cmol+/kg",
+      "indicative": false,
+      "method": "Summation of Cations",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        684.3,
+        1951.9,
+        714.3,
+        1970.5
+      ],
+      "printed_text": "7.0 70 0.0 0.3 0.8 8.0 9.1 2.8 9.2 88.0 <",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_on_row",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "% Saturation of the CEC",
+      "analyte_code": "base_saturation",
+      "value": null,
+      "printed_value": "2.8 9.2 88.0",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": null,
+      "printed_text": null,
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "value_not_grounded",
+        "model_reference_did_not_match_page",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Organic Matter %",
+      "analyte_code": "organic_matter",
+      "value": 70.0,
+      "printed_value": "70",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 700000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        155.2,
+        1955.5,
+        181.6,
+        1974.8
+      ],
+      "printed_text": "7.0 70 0.0 0.3 0.8 8.0 9.1 2.8 9.2 88.0 <",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Nitrate-N ppm",
+      "analyte_code": "n_mineral",
+      "value": 0.0,
+      "printed_value": "0.0",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 0.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        273.1,
+        1954.8,
+        306.7,
+        1974.1
+      ],
+      "printed_text": "7.0 70 0.0 0.3 0.8 8.0 9.1 2.8 9.2 88.0 <",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_on_row",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Soluble salts mmhos/cm",
+      "analyte_code": "ec",
+      "value": null,
+      "printed_value": "0.3 0.8 8.0",
+      "operator": null,
+      "unit": "mmhos/cm",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": "Mehlich 3 (ICP)",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": null,
+      "printed_text": null,
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "value_not_grounded",
+        "model_reference_did_not_match_page",
+        "found_by_model_only"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_type": "soil_based",
+      "source_role": "laboratory",
+      "crop": "Apples",
+      "cultivar": "Maintain",
+      "assumed_yield": null,
+      "period": "annual",
+      "amounts": [
+        {
+          "nutrient": "Phosphate (P2O5)",
+          "printed_amount": "100",
+          "amount": 100.0,
+          "unit": "lb/A",
+          "kg_per_ha": 112.08,
+          "page": 1,
+          "bbox": [
+            351.8,
+            1083.9,
+            396.1,
+            1108.2
+          ]
+        },
+        {
+          "nutrient": "Potash (K2O)",
+          "printed_amount": "80",
+          "amount": 80.0,
+          "unit": "lb/A",
+          "kg_per_ha": 89.67,
+          "page": 1,
+          "bbox": [
+            348.9,
+            1169.7,
+            380.4,
+            1194.0
+          ]
+        },
+        {
+          "nutrient": "Limestone",
+          "printed_amount": "NONE",
+          "amount": 0.0,
+          "unit": null,
+          "kg_per_ha": 0.0,
+          "page": null,
+          "bbox": null
+        },
+        {
+          "nutrient": "Magnesium (Mg)",
+          "printed_amount": "NONE",
+          "amount": 0.0,
+          "unit": null,
+          "kg_per_ha": 0.0,
+          "page": null,
+          "bbox": null
+        }
+      ],
+      "pages": [
+        1
+      ],
+      "note": null
+    }
+  ],
+  "run": {
+    "method": "hybrid-vision",
+    "model": "qwen2.5vl:7b",
+    "seconds": 323.3,
+    "llm_calls": 1,
+    "prompt_tokens": 6088,
+    "output_tokens": 952
+  }
+}

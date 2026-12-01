@@ -1,0 +1,126 @@
+outcome,gold,pred,status
+found,n_total 1320 kg/ha,1320 kg/ha,proposed
+found,c_n_ratio 11,11,proposed
+found,n_supplying_capacity 25 kg/ha,25 kg/ha,proposed
+found,s_available 50 kg/ha,50 kg/ha,proposed
+found,s_total 1020 kg/ha,1020 kg/ha,proposed
+found,c_s_ratio 15,15,proposed
+found,s_supplying_capacity 24 kg/ha,24 kg/ha,proposed
+found,p_available 3.9 kg/ha,"3,9 kg/ha",proposed
+found,p_stock 250 kg/ha,250 kg/ha,proposed
+found,k_available 225 kg/ha,225 kg/ha,proposed
+found,k_exchangeable 225 kg/ha,225 kg/ha,proposed
+found,ca_available 220 kg/ha,220 kg/ha,proposed
+found,ca_exchangeable 6430 kg/ha,6430 kg/ha,proposed
+found,mg_available 615 kg/ha,615 kg/ha,proposed
+found,mg_exchangeable 515 kg/ha,515 kg/ha,proposed
+found,na_available 265 kg/ha,265 kg/ha,proposed
+found,na_exchangeable 218 kg/ha,218 kg/ha,proposed
+found,si_available 188810 g/ha,188810 g/ha,proposed
+found,fe_available 6580 g/ha,6580 g/ha,proposed
+found,zn_available <140 g/ha,< 140 g/ha,proposed
+found,mn_available <370 g/ha,< 370 g/ha,proposed
+found,cu_available 65 g/ha,65 g/ha,proposed
+found,co_available 10 g/ha,10 g/ha,proposed
+found,b_available 1485 g/ha,1485 g/ha,proposed
+found,mo_available 20 g/ha,20 g/ha,proposed
+found,se_available 7.1 g/ha,"7,1 g/ha",proposed
+found,ph_water 6.8,"6,8",proposed
+found,organic_carbon 1.03 %,"1,03 %",proposed
+found,organic_matter 2.6 %,"2,6 %",proposed
+found,soc_som_ratio 0.4,"0,40",proposed
+found,carbonate_total 3.7 %,"3,7 %",proposed
+found,clay 30 %,30 %,proposed
+found,silt 53 %,53 %,proposed
+found,sand 11 %,11 %,proposed
+found,cec 263 mmol+/kg,263 mmol+/kg,proposed
+found,base_saturation 100 %,100 %,proposed
+found,ca_saturation 85 %,85 %,proposed
+found,mg_saturation 11 %,11 %,proposed
+found,k_saturation 1.5 %,"1,5 %",proposed
+found,na_saturation 2.5 %,"2,5 %",proposed
+found,h_saturation <0.1 %,"< 0,1 %",proposed
+found,al_saturation <0.1 %,"< 0,1 %",proposed
+found,soil_crumbling 5.1 score,"5,1 score",proposed
+found,soil_slaking 6.4 score,"6,4 score",proposed
+found,wind_erosion_risk 9.2 score,"9,2 score",proposed
+found,plant_available_water 17 mm,17 mm,proposed
+found,microbial_biomass 586 mg/kg,586 mg/kg,proposed
+found,microbial_activity <1 mg/kg,< 1 mg/kg,proposed
+found,fungal_bacterial_ratio 0.8,"0,8",proposed
+found,n_total 920 mg/kg,920 mg/kg,proposed
+found,s_available 34.6 mg/kg,"34,6 mg/kg",proposed
+found,s_total 710 mg/kg,710 mg/kg,proposed
+found,p_available 2.7 mg/kg,"2,7 mg/kg",proposed
+found,p_stock 40 mg/100g,40 mg/100g,proposed
+found,p_stock 17 mg/100g,17 mg/100g,proposed
+found,k_available 157 mg/kg,157 mg/kg,proposed
+found,k_exchangeable 4.0 mmol+/kg,"4,0 mmol+/kg",proposed
+found,ca_available 1.9 mmol/l,"1,9 mmol/l",proposed
+found,ca_exchangeable 242 mmol+/kg,242 mmol+/kg,proposed
+found,mg_available 427 mg/kg,427 mg/kg,proposed
+found,mg_exchangeable 29.4 mmol+/kg,"29,4 mmol+/kg",proposed
+found,na_available 184 mg/kg,184 mg/kg,proposed
+found,na_exchangeable 6.6 mmol+/kg,"6,6 mmol+/kg",proposed
+found,si_available 131210 µg/kg,131210 µg/kg,proposed
+found,fe_available 4570 µg/kg,4570 µg/kg,proposed
+found,zn_available <100 µg/kg,< 100 µg/kg,proposed
+found,mn_available <260 µg/kg,< 260 µg/kg,proposed
+found,cu_available 45 µg/kg,45 µg/kg,proposed
+found,co_available 5.5 µg/kg,"5,5 µg/kg",proposed
+found,b_available 1033 µg/kg,1033 µg/kg,proposed
+found,mo_available 12 µg/kg,12 µg/kg,proposed
+found,se_available 4.9 µg/kg,"4,9 µg/kg",proposed
+found,inorganic_carbon 0.45 %,"0,45 %",proposed
+found,fungal_biomass 165 mg/kg,165 mg/kg,proposed
+found,bacterial_biomass 213 mg/kg,213 mg/kg,proposed
+found,bulk_density 1439 kg/m3,1439 kg/m3,proposed
+missed,fraction_lt16um 46 %,,
+missed_optional,p_supplying_capacity 15,,
+missed,field_capacity 37.1 %,,
+missed,irrigation_point 26.0 %,,
+missed,wilting_point 19.9 %,,
+advice_leaked_into_measurements,,Copper (Cu) Apple Golden Delicious = 0  (p3),needs_review
+advice_leaked_into_measurements,,Boron (B) Apple Golden Delicious = 0  (p3),needs_review
+extra,,Stock of organic matter which will = 1  (p5),needs_review
+extra,,Supply of organic matter through grass. = 1250  (p5),needs_review
+extra,,For increasing the soil organic matter = 1440  (p5),needs_review
+extra,,Clay is smaller than = 2  (p6),needs_review
+extra,,and sand particles are larger than = 50  (p6),needs_review
+advice_missed,advice - organic_matter 0.0 kg/ha,,
+advice_missed,advice appl N 72.0 kg/ha,,
+advice_missed,advice appl SO3 5.0 kg/ha,,
+advice_missed,advice appl P2O5 10.0 kg/ha,,
+advice_missed,advice appl K2O 35.0 kg/ha,,
+advice_missed,advice appl CaO 75.0 kg/ha,,
+advice_missed,advice appl MgO 0.0 kg/ha,,
+advice_missed,advice appl Zn 0.5 kg/ha,,
+advice_missed,advice appl Cu 0.0 kg/ha,,
+advice_missed,advice appl B 0.0 kg/ha,,
+advice_missed,advice cher N 72.0 kg/ha,,
+advice_missed,advice cher SO3 0.0 kg/ha,,
+advice_missed,advice cher P2O5 15.0 kg/ha,,
+advice_missed,advice cher K2O 35.0 kg/ha,,
+advice_missed,advice cher CaO 40.0 kg/ha,,
+advice_missed,advice cher MgO 0.0 kg/ha,,
+advice_missed,advice cher Zn 0.5 kg/ha,,
+advice_missed,advice cher Cu 0.0 kg/ha,,
+advice_missed,advice cher B 0.0 kg/ha,,
+advice_missed,advice waln N 176.0 kg/ha,,
+advice_missed,advice waln SO3 0.0 kg/ha,,
+advice_missed,advice waln P2O5 15.0 kg/ha,,
+advice_missed,advice waln K2O 30.0 kg/ha,,
+advice_missed,advice waln CaO 5.0 kg/ha,,
+advice_missed,advice waln MgO 0.0 kg/ha,,
+advice_missed,advice waln Zn 0.5 kg/ha,,
+advice_missed,advice waln Cu 0.0 kg/ha,,
+advice_missed,advice waln B 0.0 kg/ha,,
+advice_extra,,unspecified - N 72.0 kg/ha,
+advice_extra,,unspecified - SO3 5.0 kg/ha,
+advice_extra,,unspecified - P2O5 10.0 kg/ha,
+advice_extra,,unspecified - K2O 35.0 kg/ha,
+advice_extra,,unspecified - CaO 75.0 kg/ha,
+advice_extra,,unspecified - MgO 0.0 kg/ha,
+advice_extra,,unspecified - Zn 0.5 kg/ha,
+advice_extra,,unspecified - SO3 2028.0 kg/ha,
+advice_extra,,unspecified - P2O5 4.0 kg/ha,

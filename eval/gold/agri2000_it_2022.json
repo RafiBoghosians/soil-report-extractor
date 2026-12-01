@@ -1,0 +1,37 @@
+{
+  "file": "agri2000_it_2022.pdf",
+  "private": true,
+  "variants": ["agri2000_it_2022_photo.jpg"],
+  "source": "AGRI 2000 Italia soil report IT30415 (2022), provided by AygiGen. Not published in this repo.",
+  "labelled_by": "Transcribed from the PDF page images with Claude Code on 2026-11-29. Every value checked by hand against the PDF by Rafi Boghosians on 2026-12-01",
+  "notes": [
+    "The file name says 45 cm, the report itself prints no depth: depth stays null.",
+    "Bars M.BAS..M.ALTO are graphics only; the low/normal/high rating is not printed as text and is out of scope for v1."
+  ],
+  "report": {"laboratory": "AGRI 2000 Italia", "report_id": "IT30415", "sampled_on": "2022-02-10"},
+  "measurements": [
+    {"code": "sand", "value": 51.0, "unit": "%", "pages": [1]},
+    {"code": "silt", "value": 34.0, "unit": "%", "pages": [1]},
+    {"code": "clay", "value": 15.0, "unit": "%", "pages": [1]},
+    {"code": "ph_water", "value": 8.24, "unit": "", "pages": [1]},
+    {"code": "ec", "value": 0.32, "unit": "dS/m", "pages": [1]},
+    {"code": "carbonate_total", "value": 8.0, "unit": "%", "pages": [1]},
+    {"code": "carbonate_active", "value": 4.0, "unit": "%", "pages": [1]},
+    {"code": "cec", "value": 11.0, "unit": "meq/100g", "pages": [1]},
+    {"code": "c_n_ratio", "value": 5.4, "unit": "", "pages": [1]},
+    {"code": "mg_k_ratio", "value": 5.4, "unit": "meq/meq", "pages": [1]},
+    {"code": "organic_matter", "value": 0.83, "unit": "%", "pages": [1]},
+    {"code": "n_total", "value": 0.90, "unit": "‰", "pages": [1]},
+    {"code": "p_available", "value": 12, "unit": "ppm", "pages": [1]},
+    {"code": "k_exchangeable", "value": 440, "unit": "ppm", "pages": [1]},
+    {"code": "ca_exchangeable", "value": 4584, "unit": "ppm", "pages": [1]},
+    {"code": "mg_exchangeable", "value": 729, "unit": "ppm", "pages": [1]},
+    {"code": "na_exchangeable", "value": 105, "unit": "ppm", "pages": [1]},
+    {"code": "fe_available", "value": 3.8, "unit": "ppm", "pages": [1]},
+    {"code": "mn_available", "value": 2.6, "unit": "ppm", "pages": [1]},
+    {"code": "zn_available", "value": 4.0, "unit": "ppm", "pages": [1]},
+    {"code": "cu_available", "value": 1.1, "unit": "ppm", "pages": [1]},
+    {"code": "b_available", "value": 0.5, "unit": "ppm", "pages": [1]}
+  ],
+  "recommendations": []
+}

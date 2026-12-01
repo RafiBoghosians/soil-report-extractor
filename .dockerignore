@@ -1,0 +1,12 @@
+# Keep private data and local state out of the image (compose mounts the folder at run time anyway)
+.git
+.cache
+.idea
+*.iml
+.pytest_cache
+.env
+out
+data/private
+data/unseen
+data/reports/agri2000_it_2022.pdf
+data/reports/eurofins_nl_2024.pdf

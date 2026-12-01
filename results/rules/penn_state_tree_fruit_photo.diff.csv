@@ -1,0 +1,16 @@
+outcome,gold,pred,status
+found,ph_water 7.0,7.0,proposed
+found,p_available 160 lb/A,160 lb/A,proposed
+found,k_exchangeable 240 lb/A,240 lb/A,proposed
+found,mg_exchangeable 332 lb/A,332 lb/A,proposed
+found,ca_exchangeable 4448 lb/A,4448 lb/A,proposed
+missed,p_available 70 lb/A,,
+missed,acidity_exchangeable 0.0 meq/100g,,
+missed,k_exchangeable 0.3 meq/100g,,
+missed,mg_exchangeable 0.8 meq/100g,,
+missed,ca_exchangeable 8.0 meq/100g,,
+missed,cec 9.1 meq/100g,,
+missed,k_saturation 2.8 %,,
+missed,mg_saturation 9.2 %,,
+missed,ca_saturation 88.0 %,,
+extra,,pH = 5 % (p1),needs_review

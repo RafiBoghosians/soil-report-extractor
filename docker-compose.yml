@@ -1,0 +1,38 @@
+# Usage:
+#   docker compose run --rm soilx extract data/reports/penn_state_tree_fruit.pdf
+#   docker compose run --rm soilx eval
+# The model runs in Ollama. Use your own Ollama (default, OLLAMA_URL in .env) or start
+# the bundled one with:  docker compose --profile ollama up -d ollama
+# Traces: every run writes .cache/traces/ (read with `soilx trace`). To see them in a UI:
+#   docker compose --profile tracing up -d jaeger      # then open http://localhost:16686
+#   OTEL_EXPORTER_OTLP_ENDPOINT=http://jaeger:4318 docker compose run --rm soilx extract ...
+services:
+  soilx:
+    build: .
+    image: soilx
+    working_dir: /app
+    volumes:
+      - .:/app
+    environment:
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      SOILX_MODEL: ${SOILX_MODEL:-qwen2.5vl:7b}
+      SOILX_CACHE: /app/.cache/llm
+      SOILX_THREADS: ${SOILX_THREADS:-12}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  ollama:
+    profiles: ["ollama"]
+    image: ollama/ollama:0.12.6
+    ports: ["11434:11434"]
+    volumes:
+      - ollama:/root/.ollama
+
+  jaeger:
+    profiles: ["tracing"]
+    image: jaegertracing/all-in-one:1.62.0
+    ports: ["16686:16686"]  # UI; OTLP/HTTP on 4318 inside the compose network
+
+volumes:
+  ollama:

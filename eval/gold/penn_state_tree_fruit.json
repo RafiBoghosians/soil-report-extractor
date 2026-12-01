@@ -1,0 +1,32 @@
+{
+  "file": "penn_state_tree_fruit.pdf",
+  "variants": ["penn_state_tree_fruit_photo.jpg"],
+  "source": "https://agsci.psu.edu/aasl/soil-testing/fertility/handbooks/tree-fruits/forms/sample-soil-test-report-for-tree-fruits",
+  "labelled_by": "Transcribed from the PDF page images with Claude Code on 2026-11-29. Every value checked by hand against the PDF by Rafi Boghosians on 2026-12-01",
+  "notes": [
+    "pH 7.0 is printed twice on page 1 (nutrient levels and laboratory results): one record.",
+    "Nutrient levels are Mehlich 3 values expressed as oxides in lb/A; the laboratory results give the same sample as P lb/A and meq/100g. Both are kept: they are different printed quantities.",
+    "DATE 06/11/2014 is a US date (11 June 2014); the report does not say whether it is sampling or report date."
+  ],
+  "report": {"laboratory": "Penn State Agricultural Analytical Services Laboratory", "report_id": "S01-19627", "any_date": "2014-06-11"},
+  "measurements": [
+    {"code": "ph_water", "value": 7.0, "unit": "", "pages": [1]},
+    {"code": "p_available", "value": 160, "unit": "lb/A", "expressed_as": "P2O5", "pages": [1]},
+    {"code": "k_exchangeable", "value": 240, "unit": "lb/A", "expressed_as": "K2O", "pages": [1]},
+    {"code": "mg_exchangeable", "value": 332, "unit": "lb/A", "expressed_as": "MgO", "pages": [1]},
+    {"code": "ca_exchangeable", "value": 4448, "unit": "lb/A", "expressed_as": "CaO", "pages": [1]},
+    {"code": "p_available", "value": 70, "unit": "lb/A", "pages": [1]},
+    {"code": "acidity_exchangeable", "value": 0.0, "unit": "meq/100g", "pages": [1]},
+    {"code": "k_exchangeable", "value": 0.3, "unit": "meq/100g", "pages": [1]},
+    {"code": "mg_exchangeable", "value": 0.8, "unit": "meq/100g", "pages": [1]},
+    {"code": "ca_exchangeable", "value": 8.0, "unit": "meq/100g", "pages": [1]},
+    {"code": "cec", "value": 9.1, "unit": "meq/100g", "pages": [1]},
+    {"code": "k_saturation", "value": 2.8, "unit": "%", "pages": [1]},
+    {"code": "mg_saturation", "value": 9.2, "unit": "%", "pages": [1]},
+    {"code": "ca_saturation", "value": 88.0, "unit": "%", "pages": [1]}
+  ],
+  "recommendations": [
+    {"type": "unspecified", "crop": "Apples-Maintain", "page": 1, "amounts": [{"nutrient": "lime", "value": 0, "unit": "lb/A", "printed": "NONE"}, {"nutrient": "Magnesium (Mg)", "value": 0, "unit": "lb/A", "printed": "NONE"}, {"nutrient": "P2O5", "value": 100, "unit": "lb/A"}, {"nutrient": "K2O", "value": 80, "unit": "lb/A"}]}
+  ],
+  "personal": ["JOHN JONES", "JONES FAMILY FARM", "HARMONY LANE", "GREENVILLE", "22222", "SAM COOK", "TOP GROW ENTERPRISES", "ALFALFA RD", "SMITHVILLE", "11111"]
+}

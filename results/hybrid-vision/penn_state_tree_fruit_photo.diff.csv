@@ -1,0 +1,20 @@
+outcome,gold,pred,status
+found,ph_water 7.0,7.0,proposed
+found,p_available 160 lb/A,160 lb/A,proposed
+found,k_exchangeable 240 lb/A,240 lb/A,proposed
+found,mg_exchangeable 332 lb/A,332 lb/A,proposed
+found,ca_exchangeable 4448 lb/A,4448 lb/A,proposed
+found,cec 9.1 meq/100g,9.1 meq/100g,needs_review
+missed,p_available 70 lb/A,,
+missed,acidity_exchangeable 0.0 meq/100g,,
+missed,k_exchangeable 0.3 meq/100g,,
+missed,mg_exchangeable 0.8 meq/100g,,
+missed,ca_exchangeable 8.0 meq/100g,,
+missed,k_saturation 2.8 %,,
+missed,mg_saturation 9.2 %,,
+missed,ca_saturation 88.0 %,,
+extra,,pH = 5 % (p1),needs_review
+extra,,% Saturation of the CEC = 2.8 9.2 88.0 % (p1),needs_review
+extra,,Organic Matter % = 70 % (p1),needs_review
+advice_leaked_into_measurements,,Nitrate-N ppm = 0.0 ppm (p1),needs_review
+extra,,Soluble salts mmhos/cm = 0.3 0.8 8.0 mmhos/cm (p1),needs_review

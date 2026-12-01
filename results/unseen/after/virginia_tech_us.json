@@ -1,0 +1,804 @@
+{
+  "document": {
+    "file": "virginia_tech_us.pdf",
+    "sha256": "4b79073a98d1cc8fecb0ee0ffc0350580eaa19a74c106a9915eb3d061623e869",
+    "pages": 2,
+    "page_sources": [
+      "text",
+      "text"
+    ],
+    "decimal_separator": ".",
+    "hidden_text": [],
+    "instruction_like_rows": []
+  },
+  "report": {
+    "laboratory": "Virginia Tech Soil Testing Laboratory",
+    "report_id": "99002",
+    "sample": "Farm",
+    "sampled_on": "2026-03-10",
+    "reported_on": "2026-03-12",
+    "depth_from_cm": null,
+    "depth_to_cm": null
+  },
+  "measurements": [
+    {
+      "name": "soil pH",
+      "analyte_code": "ph_water",
+      "value": 5.7,
+      "printed_value": "5.7",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 5.7,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "Buffer pH",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        334.6,
+        190.3,
+        342.1
+      ],
+      "printed_text": "soil pH 5.7 see Target pH below 􏃈",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "conflicting_values_for_same_quantity"
+      ]
+    },
+    {
+      "name": "P",
+      "analyte_code": "p_available",
+      "value": 24.0,
+      "printed_value": "24",
+      "operator": null,
+      "unit": "lb/Ac",
+      "expressed_as": null,
+      "normalized_value": 26.9004,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        181.0,
+        352.2,
+        189.3,
+        359.7
+      ],
+      "printed_text": "P lbs/Ac 24 M 􏋬 􏋬 Level should be monitored",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "K",
+      "analyte_code": "k_exchangeable",
+      "value": 280.0,
+      "printed_value": "280",
+      "operator": null,
+      "unit": "lb/Ac",
+      "expressed_as": null,
+      "normalized_value": 313.838,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": "H",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        178.9,
+        369.8,
+        191.3,
+        377.2
+      ],
+      "printed_text": "K lbs/Ac 280 H",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Ca",
+      "analyte_code": "ca_exchangeable",
+      "value": 808.0,
+      "printed_value": "808",
+      "operator": null,
+      "unit": "lb/Ac",
+      "expressed_as": null,
+      "normalized_value": 905.6468,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": "M-",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        178.9,
+        387.3,
+        191.3,
+        394.8
+      ],
+      "printed_text": "Ca lbs/Ac 808 M- 􏋬 􏃈 Plant Specific",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Mg",
+      "analyte_code": "mg_exchangeable",
+      "value": 9.0,
+      "printed_value": "9",
+      "operator": null,
+      "unit": "lb/Ac",
+      "expressed_as": null,
+      "normalized_value": 10.08765,
+      "normalized_unit": "kg/ha",
+      "indicative": false,
+      "method": "L-",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        183.1,
+        404.9,
+        187.2,
+        412.4
+      ],
+      "printed_text": "Mg lbs/Ac 9 L- 􏌒",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Zn",
+      "analyte_code": "zn_available",
+      "value": 1.4,
+      "printed_value": "1.4",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 1.4,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        422.5,
+        190.3,
+        429.9
+      ],
+      "printed_text": "Zn ppm 1.4",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Mn",
+      "analyte_code": "mn_available",
+      "value": 1.7,
+      "printed_value": "1.7",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 1.7,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        440.0,
+        190.3,
+        447.5
+      ],
+      "printed_text": "Mn ppm 1.7",
+      "repeated_pages": [
+        2
+      ],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Cu",
+      "analyte_code": "cu_available",
+      "value": 0.4,
+      "printed_value": "0.4",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 0.4,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        457.6,
+        190.3,
+        465.1
+      ],
+      "printed_text": "Cu ppm 0.4",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Fe",
+      "analyte_code": "fe_available",
+      "value": 12.3,
+      "printed_value": "12.3",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 12.3,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        177.9,
+        475.2,
+        192.4,
+        482.6
+      ],
+      "printed_text": "Fe ppm 12.3",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "conflicting_values_for_same_quantity"
+      ]
+    },
+    {
+      "name": "B",
+      "analyte_code": "b_available",
+      "value": 0.3,
+      "printed_value": "0.3",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 0.3,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        492.8,
+        190.3,
+        500.2
+      ],
+      "printed_text": "B ppm 0.3",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Soluble Salts ppm",
+      "analyte_code": "ec",
+      "value": 1638.0,
+      "printed_value": "1638",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 1638.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Moderate",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        176.8,
+        527.9,
+        193.4,
+        535.3
+      ],
+      "printed_text": "Soluble Salts ppm 1638 Moderate 􏋬",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_not_expected_for_analyte:ppm"
+      ]
+    },
+    {
+      "name": "Organic Matter %",
+      "analyte_code": "organic_matter",
+      "value": 1.9,
+      "printed_value": "1.9",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 19000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        179.9,
+        545.5,
+        190.3,
+        552.9
+      ],
+      "printed_text": "Organic Matter % 1.9",
+      "repeated_pages": [],
+      "status": "proposed",
+      "issues": []
+    },
+    {
+      "name": "Acidity (%)",
+      "analyte_code": "acidity_exchangeable",
+      "value": 52.5,
+      "printed_value": "52.5",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 525000.0,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        167.9,
+        589.6,
+        182.4,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": []
+    },
+    {
+      "name": "more information regarding the organic matter",
+      "analyte_code": "organic_matter",
+      "value": 1.0,
+      "printed_value": "1",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 1.0,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": null,
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 2,
+      "bbox": [
+        259.9,
+        41.3,
+        264.0,
+        48.7
+      ],
+      "printed_text": "more information regarding the organic matter test, see Soil Test Note 1 (Comment 679.)",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unit_missing"
+      ]
+    },
+    {
+      "name": "Buffer Index",
+      "analyte_code": "ph_buffer",
+      "value": 5.95,
+      "printed_value": "5.95",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 5.95,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        177.9,
+        510.3,
+        192.4,
+        517.8
+      ],
+      "printed_text": "Buffer Index 5.95",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Est. CEC (meq/100g)",
+      "analyte_code": "cec",
+      "value": 5.09,
+      "printed_value": "5.09",
+      "operator": null,
+      "unit": "meq/100g",
+      "expressed_as": null,
+      "normalized_value": 5.09,
+      "normalized_unit": "cmol+/kg",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        32.3,
+        589.6,
+        46.8,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Base Sat. (%)",
+      "analyte_code": "base_saturation",
+      "value": 47.5,
+      "printed_value": "47.5",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 47.5,
+      "normalized_unit": "%",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        246.3,
+        589.6,
+        260.8,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Ca Sat. (%)",
+      "analyte_code": "ca_saturation",
+      "value": 39.72,
+      "printed_value": "39.72",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 39.72,
+      "normalized_unit": "%",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        339.2,
+        589.6,
+        357.8,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Mg Sat. (%)",
+      "analyte_code": "mg_saturation",
+      "value": 0.72,
+      "printed_value": "0.72",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 0.72,
+      "normalized_unit": "%",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        418.3,
+        589.6,
+        432.8,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "K Sat. (%)",
+      "analyte_code": "k_saturation",
+      "value": 7.06,
+      "printed_value": "7.06",
+      "operator": null,
+      "unit": "%",
+      "expressed_as": null,
+      "normalized_value": 7.06,
+      "normalized_unit": "%",
+      "indicative": false,
+      "method": "M",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 1,
+      "bbox": [
+        499.4,
+        589.6,
+        513.9,
+        597.1
+      ],
+      "printed_text": "5.09 52.5 47.5 39.72 0.72 7.06",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "pH (water)",
+      "analyte_code": "ph_water",
+      "value": 6.2,
+      "printed_value": "6.2",
+      "operator": null,
+      "unit": null,
+      "expressed_as": null,
+      "normalized_value": 6.2,
+      "normalized_unit": "",
+      "indicative": false,
+      "method": "Adjustment",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 2,
+      "bbox": [
+        282.5,
+        94.5,
+        292.9,
+        102.0
+      ],
+      "printed_text": "Productivity Group: IIb Target pH: 6.2",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_not_on_row",
+        "target_range_reference_invented",
+        "found_by_model_only",
+        "conflicting_values_for_same_quantity"
+      ]
+    },
+    {
+      "name": "Exchangeable acidity",
+      "analyte_code": "acidity_exchangeable",
+      "value": 190.0,
+      "printed_value": "190",
+      "operator": null,
+      "unit": "Bushels/Acre",
+      "expressed_as": null,
+      "normalized_value": null,
+      "normalized_unit": null,
+      "indicative": false,
+      "method": "Credit from Soybeans",
+      "accredited": false,
+      "target_low": 25.0,
+      "target_high": 165.0,
+      "page": 2,
+      "bbox": [
+        333.8,
+        137.1,
+        346.3,
+        144.6
+      ],
+      "printed_text": "Nitrogen amount to add: 190 - 25 ( credit from Soybeans ) = 165 Pounds/Acre",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "unknown_unit:Bushels/Acre",
+        "unit_not_on_row",
+        "found_by_model_only"
+      ]
+    },
+    {
+      "name": "Available iron",
+      "analyte_code": "fe_available",
+      "value": 1.4,
+      "printed_value": "1.4",
+      "operator": null,
+      "unit": "ppm",
+      "expressed_as": null,
+      "normalized_value": 1.4,
+      "normalized_unit": "mg/kg",
+      "indicative": false,
+      "method": "Sufficient",
+      "accredited": false,
+      "target_low": null,
+      "target_high": null,
+      "page": 2,
+      "bbox": [
+        100.2,
+        278.2,
+        110.6,
+        285.7
+      ],
+      "printed_text": "Zn ppm 1.4 Sufficient 􏄑",
+      "repeated_pages": [],
+      "status": "needs_review",
+      "issues": [
+        "target_range_reference_invented",
+        "found_by_model_only",
+        "conflicting_values_for_same_quantity"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_type": "soil_based",
+      "source_role": "laboratory",
+      "crop": "Corn",
+      "cultivar": null,
+      "assumed_yield": 190.0,
+      "period": null,
+      "amounts": [
+        {
+          "nutrient": "Nitrogen (N)",
+          "printed_amount": "165",
+          "amount": 165.0,
+          "unit": "lb/Ac",
+          "kg_per_ha": 184.94,
+          "page": 2,
+          "bbox": [
+            146.9,
+            182.9,
+            159.3,
+            190.4
+          ]
+        },
+        {
+          "nutrient": "Phosphorus (P2O5 )",
+          "printed_amount": "150",
+          "amount": 150.0,
+          "unit": "lb/Ac",
+          "kg_per_ha": 168.13,
+          "page": 2,
+          "bbox": [
+            146.9,
+            200.5,
+            159.3,
+            207.9
+          ]
+        },
+        {
+          "nutrient": "Potassium (K2O)",
+          "printed_amount": "40",
+          "amount": 40.0,
+          "unit": "lb/Ac",
+          "kg_per_ha": 44.83,
+          "page": 2,
+          "bbox": [
+            146.9,
+            218.0,
+            155.2,
+            225.5
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ],
+      "note": null
+    },
+    {
+      "recommendation_type": "soil_based",
+      "source_role": "laboratory",
+      "crop": "Peanuts",
+      "cultivar": null,
+      "assumed_yield": null,
+      "period": null,
+      "amounts": [
+        {
+          "nutrient": "Boron",
+          "printed_amount": "NONE",
+          "amount": 0.0,
+          "unit": "ppm",
+          "kg_per_ha": null,
+          "page": null,
+          "bbox": null
+        }
+      ],
+      "pages": [
+        2
+      ],
+      "note": null
+    },
+    {
+      "recommendation_type": "unspecified",
+      "source_role": "laboratory",
+      "crop": null,
+      "cultivar": null,
+      "assumed_yield": null,
+      "period": null,
+      "amounts": [
+        {
+          "nutrient": "Lime",
+          "printed_amount": "1.5",
+          "amount": 1.5,
+          "unit": "Tons/Acre",
+          "kg_per_ha": 3362.55,
+          "page": 2,
+          "bbox": [
+            359.8,
+            105.7,
+            370.1,
+            113.2
+          ]
+        }
+      ],
+      "pages": [
+        2
+      ],
+      "note": null
+    }
+  ],
+  "run": {
+    "method": "hybrid",
+    "model": "qwen2.5vl:7b",
+    "seconds": 459.4,
+    "llm_calls": 2,
+    "prompt_tokens": 4082,
+    "output_tokens": 4335
+  }
+}

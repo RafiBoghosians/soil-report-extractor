@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.cache/
+# The two orchard reports contain a grower's personal data (names, phone numbers,
+# client numbers). They are not published here; see data/reports/README.md.
+data/reports/agri2000_it_2022.pdf
+data/reports/eurofins_nl_2024.pdf
+data/private/
+
+# IDE
+.idea/
+*.iml
+
+# local outputs from demo runs
+out/
+
+# public example reports from other labs, used only for the unseen-lab test (not ours to republish)
+data/unseen/
